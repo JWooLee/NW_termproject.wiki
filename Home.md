@@ -49,3 +49,9 @@ during playing,then sound music comes out.
 * 201233326 / 이정우
 * 201332934 / 전아름
 * 201433705 / 이진원
+
+
+2016-11-16
+We make Login_GUI.  
+Just Gui, doesn't have actionListener and send to server.
+[![login_Gui.png](https://s14.postimg.org/hg3mxbqkh/login_Gui.png)](https://postimg.org/image/vmjdsk1fh/)
