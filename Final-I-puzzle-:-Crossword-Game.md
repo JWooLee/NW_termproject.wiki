@@ -36,10 +36,10 @@ then users answer to questions and current score and rank show.
 Game ended, student who has the lowest score , You-tube link comes out and user should watch video connect with topic.
 
 - Technology
->> Java swing for JAVA GUI
->> JAVA GUI AWT
->> Database
->> JAVA socket programming : Multi-threading ( chatting )
+  Java swing for JAVA GUI
+  JAVA GUI AWT
+  Database
+  JAVA socket programming : Multi-threading ( chatting )
 
 - Roles
 
