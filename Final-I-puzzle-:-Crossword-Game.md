@@ -20,19 +20,20 @@
 
 - Game steps :
 
->> Step 1 : Users login or create new ID.
+ Step 1 : Users login or create new ID.
 If user already has ID , then input ID / Password and press 'Login' button.
 If user doesn't have ID, press "join" to create an ID. After users make their new ID, then their ID , password are stored in server's database. 
 check if ID and password are identified within database.
 
 
->> Step 2 : Game rooms
+ Step 2 : Game rooms
 User can see the game rooms, some are already playing, and some are availble to play. Also user can create new room. Each room show number of players, and topic of subject. User can choose topic of subject that they need to study and evalute their knowledges. 
 
->> Step 3 : Starting game "Crossword" !
+ Step 3 : Starting game "Crossword" !
 User entered to the room and game are starting, then server send to users so they can see the quiz format and definition, 
 then users answer to questions and current score and rank show.
->> Step 4 : Game ended, then show video-link.
+
+ Step 4 : Game ended, then show video-link.
 Game ended, student who has the lowest score , You-tube link comes out and user should watch video connect with topic.
 
 - Technology
